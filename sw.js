@@ -1,5 +1,5 @@
 /* PatoSound Service Worker: 100% offline shell cache; never caches .apk, .bin, or version.json */
-const CACHE = "patosound-1.0.0-b554e58522";
+const CACHE = "patosound-1.0.0-26817d294e";
 const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
