@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "apk": "https://benzanthonydp.github.io/PATOSOUND/patosound.apk",
-  "shellMin": 1,
-  "apkSha": "8e5ce8e7192a85adb669d16ab6ff22542c776ccb7ec050d26cf737f218f5de1e",
+  "shellMin": 2,
+  "apkSha": "d66a94226e3a1d2d629b097e7e466ca5abe639fc97bfdfeaa77930f10f8080b0",
   "ota": "https://benzanthonydp.github.io/PATOSOUND/pato.bin",
-  "otaSha": "758f7ffba8e98b1c45020928decdd4489238c4846ca6b83aa4e941063bd5ca52"
+  "otaSha": "bda7e6cbd23c1cccdba38f41211ef9cd385d23e017f812d08521f8d887e960b8"
 }
