@@ -1,6 +1,6 @@
-/* PatoSound v1.1.0 Service Worker: 100% offline shell cache; never caches .apk, .bin, or version.json */
-const CACHE = "patosound-v1.1.0-9877b0cedd";
-const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
+/* PatoSound service worker: keeps the app for use without signal; never caches .apk, .bin, or version.json */
+const CACHE = "patosound-v1.2.0-de975e9402";
+const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
@@ -26,5 +26,5 @@ self.addEventListener("fetch", e => {
     e.respondWith(fetch(e.request, { cache: "no-store" }));
     return;
   }
-  e.respondWith(caches.match(e.request).then(r => r || fetch(e.request)));
+  e.respondWith(caches.match(e.request, { ignoreSearch: true }).then(r => r || fetch(e.request)));
 });
